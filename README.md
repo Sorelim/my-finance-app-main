@@ -43,7 +43,6 @@ npm run test
 
 ## 🧰 Использованные технологии
 
-
 **Front-end**
 
 ![NextJS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
